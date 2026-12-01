@@ -1,6 +1,6 @@
 # Dealer Auto API
 
-Klk, este proyecto es una API pa manejar clientes, vehiculos y ventas de un dealer. Usa Express y MongoDB con Mongoose. Aqui tienes como prenderla y como consultarla desde Postman o desde `mongosh` hecho por Joan Alexander de la Cruz D.
+Este proyecto es una API para manejar clientes, vehiculos y ventas de un dealer. Usa Express y MongoDB con Mongoose. Aqui tienes como prenderla y como consultarla desde Postman o desde `mongosh` hecho por Joan Alexander de la Cruz D.
 
 ## Que necesitas
 
